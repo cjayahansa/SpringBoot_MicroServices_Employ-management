@@ -1,0 +1,14 @@
+package com.apiclient.api_getway;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.cloud.openfeign.EnableFeignClients;
+
+@SpringBootApplication
+public class ApiGetwayApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(ApiGetwayApplication.class, args);
+	}
+
+}
